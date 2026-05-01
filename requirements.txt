@@ -1,0 +1,6 @@
+streamlit
+groq
+reportlab
+pdfplumber
+PyPDF2
+python-docx
